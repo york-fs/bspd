@@ -6597,6 +6597,39 @@
 		)
 		(uuid "88e26e26-50a1-4682-bb29-d7a0876e8661")
 	)
+	(text "Leave empty: keeps +12 V away from SDC pin 8"
+		(exclude_from_sim no)
+		(at 37 254 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "734a333e-ffcb-4c76-bc8b-260e831fb33c")
+	)
+	(text "External LV loom"
+		(exclude_from_sim no)
+		(at 27.5 267.6 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "59b36da1-31d5-4ed6-84a6-b914f36174ee")
+	)
+	(text "Internal, to current sensor"
+		(exclude_from_sim no)
+		(at 80 264 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left)
+		)
+		(uuid "883758f6-87eb-4be2-aa2c-54fc26ebbd12")
+	)
 	(text "Connectors"
 		(exclude_from_sim no)
 		(at 40.386 233.68 0)
@@ -7064,7 +7097,7 @@
 		(uuid "452dc88e-d1c4-4362-bc98-449ff77fdb74")
 	)
 	(no_connect
-		(at 35.56 261.62)
+		(at 35.56 254)
 		(uuid "67445dbb-9448-4be5-9c96-ebad59edc646")
 	)
 	(wire
@@ -7459,7 +7492,7 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 254) (xy 43.18 254)
+			(xy 35.56 261.62) (xy 43.18 261.62)
 		)
 		(stroke
 			(width 0)
@@ -9761,7 +9794,7 @@
 	)
 	(global_label "V_REF_IN"
 		(shape output)
-		(at 100.33 252.73 0)
+		(at 100.33 250.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9770,7 +9803,7 @@
 		)
 		(uuid "277b262c-56ad-499f-934a-548815bf20ae")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 100.33 252.73 0)
+			(at 100.33 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9853,7 +9886,7 @@
 	)
 	(global_label "SHUTDOWN_IN"
 		(shape output)
-		(at 43.18 243.84 0)
+		(at 43.18 256.54 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9862,7 +9895,7 @@
 		)
 		(uuid "49b57c05-99a3-4584-98cc-f519b069cc51")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.18 243.84 0)
+			(at 43.18 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10411,7 +10444,7 @@
 	)
 	(global_label "SHUTDOWN_OUT"
 		(shape input)
-		(at 43.18 246.38 0)
+		(at 43.18 261.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10420,7 +10453,7 @@
 		)
 		(uuid "b1ef84c8-7acf-4db9-a9bf-d7ff75c52712")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.18 246.38 0)
+			(at 43.18 261.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10669,7 +10702,7 @@
 	)
 	(global_label "BRAKE_IN"
 		(shape output)
-		(at 43.18 256.54 0)
+		(at 43.18 251.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10678,7 +10711,7 @@
 		)
 		(uuid "ede06d3b-1caf-4dc3-8f28-29ed3add3581")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.18 256.54 0)
+			(at 43.18 251.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11282,6 +11315,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116004"
+			(at 353.06 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 353.06 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0a94b6d7-dcac-4e32-81ea-a5b610264857")
 		)
@@ -11431,6 +11486,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 370.84 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "885012206095"
+			(at 370.84 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 370.84 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -11794,6 +11871,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116014"
+			(at 170.18 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 170.18 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f73b9c48-b653-4526-9965-a8ed700fef6f")
 		)
@@ -11863,6 +11962,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 273.05 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "885012206095"
+			(at 273.05 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 273.05 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -12457,6 +12578,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116005"
+			(at 312.42 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 312.42 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "29f1f571-dc00-4a6a-ba10-9b1945c6b112")
 		)
@@ -12604,6 +12747,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 104.14 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "560112116014"
+			(at 104.14 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 104.14 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -12850,6 +13015,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116014"
+			(at 104.14 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 104.14 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "61bacc95-79ba-49b5-833e-bf319350b0d0")
 		)
@@ -13008,6 +13195,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "885012206095"
+			(at 370.84 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 370.84 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b9076aff-e0eb-47a7-bd53-c1c5b504971a")
 		)
@@ -13046,7 +13255,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "red"
 			(at 96.52 118.4274 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13091,6 +13300,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 92.71 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "NCD0603R1"
+			(at 92.71 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Foshan NationStar"
 			(at 92.71 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -13170,6 +13401,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 63.5 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "560112116014"
+			(at 63.5 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 63.5 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -13328,6 +13581,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 234.95 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "885012206095"
+			(at 234.95 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 234.95 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -13699,7 +13974,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 75.8952 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -13733,6 +14008,28 @@
 			)
 		)
 		(property "Voltage" "50V"
+			(at 74.93 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "885012206126"
+			(at 74.93 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 74.93 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -13899,6 +14196,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "885012206095"
+			(at 351.79 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 351.79 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "75ab7141-3f09-4e60-b53b-c51460dea308")
 		)
@@ -13936,7 +14255,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "green"
 			(at 221.742 241.3 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14229,6 +14548,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "885012206095"
+			(at 313.69 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 313.69 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d68950e1-cf22-477c-b5d5-26c8fb3a5b7f")
 		)
@@ -14415,6 +14756,28 @@
 			)
 		)
 		(property "Description" "400W unidirectional Transient Voltage Suppressor, 18.0Vr, SMA(DO-214AC)"
+			(at 44.45 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "SMAJ18A"
+			(at 44.45 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Littelfuse"
 			(at 44.45 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -14737,6 +15100,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116005"
+			(at 54.61 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 54.61 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ffec6aeb-94a8-4fa2-b353-05729b223965")
 		)
@@ -14832,7 +15217,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 43.18 254 270)
+		(at 43.18 246.38 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14842,7 +15227,7 @@
 		(dnp no)
 		(uuid "5f8fb50a-7185-4fcc-96ca-467de4a8f9d1")
 		(property "Reference" "#PWR111"
-			(at 43.18 254 0)
+			(at 43.18 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14853,7 +15238,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 46.228 254 90)
+			(at 46.228 246.38 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14864,7 +15249,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 254 0)
+			(at 43.18 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14875,7 +15260,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 254 0)
+			(at 43.18 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14886,7 +15271,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 43.18 254 0)
+			(at 43.18 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15364,6 +15749,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 353.06 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "560112116005"
+			(at 353.06 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 353.06 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -16023,6 +16430,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 316.23 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "885012206095"
+			(at 316.23 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 316.23 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -17176,6 +17605,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "EEEFK1J220XP"
+			(at 62.23 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Panasonic"
+			(at 62.23 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d89df35c-a5a8-4531-87f3-6ce8d853997d")
 		)
@@ -17490,6 +17941,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "885012206095"
+			(at 208.28 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 208.28 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0c484f11-96ca-4c4b-9e97-111db5eeca59")
 		)
@@ -17729,6 +18202,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116014"
+			(at 64.77 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 64.77 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5445b766-1a0d-4181-89d6-89c250a6ad9d")
 		)
@@ -17921,7 +18416,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "red"
 			(at 95.25 61.2774 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17966,6 +18461,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 91.44 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "NCD0603R1"
+			(at 91.44 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Foshan NationStar"
 			(at 91.44 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -18125,6 +18642,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 370.84 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "885012206095"
+			(at 370.84 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 370.84 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -18510,6 +19049,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116014"
+			(at 246.38 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 246.38 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "235bcd8d-9083-46a0-9054-737b3de7de4d")
 		)
@@ -18559,7 +19120,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 139.3952 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -18593,6 +19154,28 @@
 			)
 		)
 		(property "Voltage" "16V"
+			(at 138.43 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "885012108021"
+			(at 138.43 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 138.43 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -19132,6 +19715,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116006"
+			(at 228.6 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 228.6 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "048be2fa-e8ac-435f-b1c6-2f9f0a1c5de1")
 		)
@@ -19201,6 +19806,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 104.14 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "560112116014"
+			(at 104.14 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 104.14 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -19305,7 +19932,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 43.18 251.46 90)
+		(at 43.18 243.84 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19315,7 +19942,7 @@
 		(dnp no)
 		(uuid "b8d9e4bb-5427-458b-9bb2-099b693c337d")
 		(property "Reference" "#PWR110"
-			(at 43.18 251.46 0)
+			(at 43.18 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19326,7 +19953,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 46.482 251.46 90)
+			(at 46.482 243.84 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19337,7 +19964,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 251.46 0)
+			(at 43.18 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19348,7 +19975,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 251.46 0)
+			(at 43.18 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19359,7 +19986,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 43.18 251.46 0)
+			(at 43.18 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19438,6 +20065,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 199.39 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "560112116025"
+			(at 199.39 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 199.39 266.7 0)
 			(hide yes)
 			(show_name no)
@@ -19682,6 +20331,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116005"
+			(at 361.95 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 361.95 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1aff93ce-e202-45f2-b9c8-a2c35fbd184a")
 		)
@@ -19728,7 +20399,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 299.72 55.118 90)
 			(hide yes)
 			(show_name no)
@@ -19751,6 +20422,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 299.72 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "ERA-3AEB6341V"
+			(at 299.72 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Panasonic"
 			(at 299.72 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -19841,6 +20534,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "885012206095"
+			(at 165.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 165.1 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "afa3f8e7-173b-467d-a99c-3099838db813")
 		)
@@ -19910,6 +20625,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 191.77 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "560112116006"
+			(at 191.77 261.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 191.77 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -20385,6 +21122,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 207.01 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "885012206095"
+			(at 207.01 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 207.01 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -21043,6 +21802,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116005"
+			(at 361.95 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 361.95 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c60c7004-430b-4f19-99cc-e1ef50e2aba4")
 		)
@@ -21378,7 +22159,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 100.33 250.19 270)
+		(at 100.33 252.73 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21388,7 +22169,7 @@
 		(dnp no)
 		(uuid "ce4a596f-6e4b-4bde-9a75-680be6a511b0")
 		(property "Reference" "#PWR114"
-			(at 100.33 250.19 0)
+			(at 100.33 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21399,7 +22180,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 103.378 250.19 90)
+			(at 103.378 252.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21410,7 +22191,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 100.33 250.19 0)
+			(at 100.33 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21421,7 +22202,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 100.33 250.19 0)
+			(at 100.33 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21432,7 +22213,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 100.33 250.19 0)
+			(at 100.33 252.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21588,6 +22369,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 353.06 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "560112116005"
+			(at 353.06 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 353.06 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -21906,7 +22709,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "red"
 			(at 96.52 99.3774 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21951,6 +22754,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 92.71 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "NCD0603R1"
+			(at 92.71 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Foshan NationStar"
 			(at 92.71 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -22030,6 +22855,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 34.29 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "885012206095"
+			(at 34.29 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 34.29 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -22264,6 +23111,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 54.61 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "560112116014"
+			(at 54.61 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 54.61 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -23236,7 +24105,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "red"
 			(at 95.25 44.7674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23281,6 +24150,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 91.44 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "NCD0603R1"
+			(at 91.44 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Foshan NationStar"
 			(at 91.44 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -23515,6 +24406,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 361.95 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "560112116005"
+			(at 361.95 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 361.95 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -24198,6 +25111,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116014"
+			(at 104.14 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 104.14 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b0fcf929-8c12-4770-a21e-9afe5ce00ee7")
 		)
@@ -24350,6 +25285,28 @@
 			)
 		)
 		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+			(at 255.27 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "2N7002"
+			(at 255.27 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Nexperia"
 			(at 255.27 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -25601,6 +26558,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116014"
+			(at 328.93 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 328.93 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "22b17161-64af-4076-9fde-dc8fdb252290")
 		)
@@ -25967,6 +26946,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116014"
+			(at 374.65 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 374.65 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d322d665-a7e8-4b68-9c2f-2676214b80d6")
 		)
@@ -26267,6 +27268,28 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 374.65 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "560112116014"
+			(at 374.65 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
 			(at 374.65 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -26587,6 +27610,28 @@
 				)
 			)
 		)
+		(property "Mfr #" "560112116014"
+			(at 328.93 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Würth Elektronik"
+			(at 328.93 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "55ed24af-91fe-4e32-897e-735db92cd0ee")
 		)
@@ -26667,6 +27712,28 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 337.82 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr #" "NCD0603R1"
+			(at 337.82 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mfr" "Foshan NationStar"
 			(at 337.82 247.65 0)
 			(hide yes)
 			(show_name no)
